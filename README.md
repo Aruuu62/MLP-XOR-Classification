@@ -36,4 +36,27 @@ Example outputs:
 
 ---
 
-## 📂 File Structure
+
+---
+
+## 🚀 How to Run
+1. Open the notebook in [Google Colab](https://colab.research.google.com/).  
+2. Upload the provided `.ipynb` file or copy the code from this repo.  
+3. Run all cells.  
+4. Observe:
+   - Training loss curve
+   - Evaluation metrics
+   - Confusion matrix
+   - ROC curve  
+
+---
+
+## 📖 Theory
+- **XOR Problem**: A classic problem that is not linearly separable, requiring a non-linear model (like MLP).  
+- **Activation Functions**: Hidden layer uses Sigmoid or ReLU; output layer uses Sigmoid.  
+- **Loss Function**: Mean Squared Error (MSE).  
+- **Backpropagation**: Gradient-based weight updates applied manually.  
+
+---
+
+
